@@ -678,9 +678,89 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1571507564662525755, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -4320924975125286756, guid: d5b9426caeb7ff840950f41de6d23398, type: 3}
     - target: {fileID: 2858448902726967681, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: villagersLeftText
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3483892249442937035, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_margin.w
+      value: 12.384312
+      objectReference: {fileID: 0}
+    - target: {fileID: 3483892249442937035, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_margin.x
+      value: -7.738495
+      objectReference: {fileID: 0}
+    - target: {fileID: 3483892249442937035, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_margin.y
+      value: -1.9530067
+      objectReference: {fileID: 0}
+    - target: {fileID: 3483892249442937035, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_margin.z
+      value: 171.1469
+      objectReference: {fileID: 0}
+    - target: {fileID: 3483892249442937035, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3483892249442937035, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 512
+      objectReference: {fileID: 0}
+    - target: {fileID: 3483892249442937035, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4044274527446261380, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 750
+      objectReference: {fileID: 0}
+    - target: {fileID: 4044274527446261380, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 750
+      objectReference: {fileID: 0}
+    - target: {fileID: 4044274527446261380, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.38486323
+      objectReference: {fileID: 0}
+    - target: {fileID: 4044274527446261380, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.32342356
+      objectReference: {fileID: 0}
+    - target: {fileID: 4044274527446261380, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.32342356
+      objectReference: {fileID: 0}
+    - target: {fileID: 4044274527446261380, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 879
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083919422900656351, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.526056
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083919422900656351, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.526056
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083919422900656351, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3.526056
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083919422900656351, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 1311
+      objectReference: {fileID: 0}
+    - target: {fileID: 4083919422900656351, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -391
+      objectReference: {fileID: 0}
+    - target: {fileID: 4227701764455972411, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 4720313944716215912, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -706,13 +786,25 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 473
       objectReference: {fileID: 0}
+    - target: {fileID: 7244658815972430060, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: playerOneSprite
+      value: 
+      objectReference: {fileID: -4320924975125286756, guid: d5b9426caeb7ff840950f41de6d23398, type: 3}
+    - target: {fileID: 7244658815972430060, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: playerTurnImage
+      value: 
+      objectReference: {fileID: 1571507564914690344}
+    - target: {fileID: 7244658815972430060, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: playerTwoSprite
+      value: 
+      objectReference: {fileID: 6075475212676196003, guid: 32655c2785191e747b62a548da6cda56, type: 3}
     - target: {fileID: 7544360443944392341, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: m_text
       value: "Goal: \nPossess all your rivals villagers\n\nDefeat Condition:\nAll your villagers are possessed by your opponant "
       objectReference: {fileID: 0}
     - target: {fileID: 8776459140205333202, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -32.971027
+      value: 234
       objectReference: {fileID: 0}
     - target: {fileID: 8776459140205333202, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2777,6 +2869,17 @@ Transform:
   - {fileID: 853811308}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!114 &1571507564914690344 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1571507564662525755, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+  m_PrefabInstance: {fileID: 286836243}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
