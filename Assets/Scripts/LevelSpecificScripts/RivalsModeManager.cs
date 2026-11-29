@@ -136,7 +136,7 @@ public class RivalsModeManager : MonoBehaviour
     public void EvaluateWinLoss()
     {
         if (isGameOver) return;
-        if (currentPhase != RivalsPhase.NormalTurn) return;
+        if (!p1HasMadeFirstPossession || !p2HasMadeFirstPossession) return;
 
         int p1Count = 0;
         int p2Count = 0;

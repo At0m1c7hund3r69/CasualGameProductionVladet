@@ -13,19 +13,20 @@ public class VillegersLeft : MonoBehaviour
         else { Destroy(gameObject); }
     }
 
-    //private void Start() This was all causing compiler errors
-    //{
-    //UpdateVillagerUI();
-    //}
+    private void Start()
+    {
+        //UpdateVillagerUI();
+    }
 
-    //public void Villagers(int amount)
-    //{
-    //villagerAmount += amount;
-    //UpdateVillagerUI();
-    //}
+    public void Villagers(int amount)
+    {
+        villagerAmount += amount;
+        //UpdateVillagerUI();
+    }
 
-    //private void UpdateVillagerUI() 
-    //{
-    //villagersLeftText.text = "" + villagerAmount;
-    //}
+    /*private void UpdateVillagerUI() 
+    {
+        villagersLeftText.text = "" + villagerAmount;
+    }
+    */
 }

@@ -1885,7 +1885,7 @@ Transform:
   m_GameObject: {fileID: 853811304}
   serializedVersion: 2
   m_LocalRotation: {x: 0.2588191, y: -0, z: -0, w: 0.9659258}
-  m_LocalPosition: {x: 25.92, y: 7.08, z: -64.79}
+  m_LocalPosition: {x: -1.2899667, y: 7.08, z: -37.419987}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2413,6 +2413,7 @@ MonoBehaviour:
   activePlayer: 1
   currentPhase: 0
   isGameOver: 0
+  isEnemyPhaseActive: 0
   allPawns: []
   onTurnChanged:
     m_PersistentCalls:
@@ -2685,7 +2686,7 @@ Transform:
   m_GameObject: {fileID: 2118281727}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071065, z: -0, w: 0.7071072}
-  m_LocalPosition: {x: 27.37, y: 20, z: 27.21}
+  m_LocalPosition: {x: 0, y: 20, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

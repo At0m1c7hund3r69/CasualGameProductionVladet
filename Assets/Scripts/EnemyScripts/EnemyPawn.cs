@@ -224,6 +224,7 @@ public class EnemyPawn : MonoBehaviour
         }
 
         if (TurnManager.instance)TurnManager.instance.UnRegisterEnemy(targetEnemy);
+        if (RivalsModeManager.instance != null) RivalsModeManager.instance.allPawns.Remove(targetEnemy);
         Destroy(targetEnemy.gameObject);
 
         gridManager.Grid[coordinate].IsOccupied = false;
