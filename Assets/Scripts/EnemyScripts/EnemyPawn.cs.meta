@@ -1,2 +1,18 @@
 fileFormatVersion: 2
 guid: c8094c22ec6aad447ae7b651db1d2c3a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - gridManager: {instanceID: 0}
+  - possessedMaterial: {instanceID: 0}
+  - possessVfx: {instanceID: 0}
+  - possessSfx: {instanceID: 0}
+  - moveSfx: {instanceID: 0}
+  - player1Material: {fileID: 2100000, guid: f9d84ec2fc5c97b439102eea4dcedae0, type: 2}
+  - player2Material: {fileID: 2100000, guid: ec12c195f27eacd4ea7f3b659a69b6a5, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
