@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
 using System.Collections;
+using UnityEngine.UI;
 
 public class TurnCounter : MonoBehaviour
 {
@@ -12,6 +13,11 @@ public class TurnCounter : MonoBehaviour
     [SerializeField] private TMP_Text playerText;
     [SerializeField] private GameObject winPanel;
     [SerializeField] private TMP_Text winText;
+
+    [Header("Player Turn Images")]
+    [SerializeField] private Image playerTurnImage;
+    [SerializeField] private Sprite playerOneSprite;
+    [SerializeField] private Sprite playerTwoSprite;
 
     [Header("End-of-Match Flow")]
     [SerializeField] private string mainMenuSceneName = "MainMenu";
@@ -27,6 +33,14 @@ public class TurnCounter : MonoBehaviour
 
     private void Start()
     {
+        StartCoroutine(InitializeTurnCounter());
+    }
+
+    private IEnumerator InitializeTurnCounter()
+    {
+        yield return new WaitForSeconds(.01f);
+        currentTurn = 1;
+        
         if (winPanel != null) winPanel.SetActive(false);
 
         if (RivalsModeManager.instance != null)
@@ -57,11 +71,22 @@ public class TurnCounter : MonoBehaviour
             turnText.text = "" + currentTurn;
         }
 
-        if (playerText != null)
+
+        if (activePlayer == RivalsModeManager.RivalsPlayer.Player1)
         {
-            playerText.text = (activePlayer == RivalsModeManager.RivalsPlayer.Player1)
-                ? "Player 1"
-                : "Player 2";
+            if (playerText != null)
+                playerText.text = "Player 1";
+
+            if (playerTurnImage != null)
+                playerTurnImage.sprite = playerOneSprite;
+        }
+        else
+        {
+            if (playerText != null)
+                playerText.text = "Player 2";
+
+            if (playerTurnImage != null)
+                playerTurnImage.sprite = playerTwoSprite;
         }
 
         currentTurn++;
@@ -109,16 +134,21 @@ public class TurnCounter : MonoBehaviour
             turnText.text = "" + currentTurn;
         }
 
-        if (playerText != null)
+        if (currentTurn % 2 == 1)
         {
-            if (currentTurn % 2 == 1)
-            {
+            if (turnText != null)
                 playerText.text = "Player 1";
-            }
-            else
-            {
+
+            if (playerTurnImage != null)
+                playerTurnImage.sprite = playerOneSprite;
+        }
+        else
+        {
+            if (turnText != null)
                 playerText.text = "Player 2";
-            }
+
+            if (playerTurnImage != null)
+                playerTurnImage.sprite = playerTwoSprite;
         }
     }
 }
