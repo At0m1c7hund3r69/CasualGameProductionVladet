@@ -784,7 +784,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7114118873230525729, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 473
+      value: 487
       objectReference: {fileID: 0}
     - target: {fileID: 7244658815972430060, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: playerOneSprite
@@ -800,7 +800,23 @@ PrefabInstance:
       objectReference: {fileID: 6075475212676196003, guid: 32655c2785191e747b62a548da6cda56, type: 3}
     - target: {fileID: 7544360443944392341, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: m_text
-      value: "Goal: \nPossess all your rivals villagers\n\nDefeat Condition:\nAll your villagers are possessed by your opponant "
+      value: "Goal: \n2 Players take turns moving their possessed.\nBoth start the game by choosing a villager to possess.\n\nDefeat Condition:\nAll your villagers are possessed by your opponent "
+      objectReference: {fileID: 0}
+    - target: {fileID: 7544360443944392341, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_fontSize
+      value: 32
+      objectReference: {fileID: 0}
+    - target: {fileID: 7544360443944392341, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_lineSpacing
+      value: -3.77
+      objectReference: {fileID: 0}
+    - target: {fileID: 7544360443944392341, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 32
+      objectReference: {fileID: 0}
+    - target: {fileID: 7544360443944392341, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
+      propertyPath: m_characterHorizontalScale
+      value: 1.04
       objectReference: {fileID: 0}
     - target: {fileID: 8776459140205333202, guid: b4042903aaa052e4eb17df83aa7be535, type: 3}
       propertyPath: m_LocalPosition.x
