@@ -1656,8 +1656,7 @@ Transform:
   m_LocalPosition: {x: 0.7200012, y: 15.06, z: -47.99}
   m_LocalScale: {x: 1, y: 11.99885, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1096672629}
+  m_Children: []
   m_Father: {fileID: 1736516214}
   m_LocalEulerAnglesHint: {x: 35.718, y: 0, z: 0}
 --- !u!114 &739106580
@@ -2902,7 +2901,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 739106579}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalScale.x
@@ -2910,31 +2909,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.2889318
+      value: 10.634001
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2.2393928
+      value: 10.634
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -19.088306
+      value: -0.23830605
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.8668098
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 28.903545
+      value: -18.599998
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.9518141
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.3066756
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
       propertyPath: m_LocalRotation.y
@@ -3064,11 +3063,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1096672631}
   m_SourcePrefab: {fileID: 100100000, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
---- !u!4 &1096672629 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
-  m_PrefabInstance: {fileID: 1096672628}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1096672630 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b3fe8ceda553f0d4fad98f97bfc8e221, type: 3}
@@ -4473,7 +4467,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7964059516450003221, guid: 5d6fd59ea3e76084b88a595cc6baaeb9, type: 3}
       propertyPath: m_text
-      value: "Goal: \nTake control of a starting villager and possess the ones that remain\n\nDefeat Condition:\nAll possessed villagers are killed "
+      value: "Goal: \nTake control of a starting villager (by tapping one)and possess the ones that remain\n\nDefeat Condition:\nAll possessed villagers are killed "
+      objectReference: {fileID: 0}
+    - target: {fileID: 7964059516450003221, guid: 5d6fd59ea3e76084b88a595cc6baaeb9, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 7964059516450003221, guid: 5d6fd59ea3e76084b88a595cc6baaeb9, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 36
       objectReference: {fileID: 0}
     - target: {fileID: 9221341392749020498, guid: 5d6fd59ea3e76084b88a595cc6baaeb9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4753,8 +4755,11 @@ MonoBehaviour:
   mainCamera: {fileID: 739106578}
   rotationSpeed: 0.2
   zoomSpeed: 0.01
+  pcScrollZoomSpeed: 0.02
   minFOV: 25
   maxFOV: 70
+  minOrthoSize: 2
+  maxOrthoSize: 12
   pinchDeadzone: 2.5
 --- !u!1001 &1767004307
 PrefabInstance:
@@ -5937,5 +5942,6 @@ SceneRoots:
   - {fileID: 797908716}
   - {fileID: 1283441080}
   - {fileID: 1736516214}
+  - {fileID: 1096672628}
   - {fileID: 1620902723}
   - {fileID: 1330302692}
