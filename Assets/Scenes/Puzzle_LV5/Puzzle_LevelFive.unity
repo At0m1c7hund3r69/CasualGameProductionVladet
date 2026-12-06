@@ -5992,7 +5992,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 797512612861174252, guid: 4206db06de470da47ba431c2697e2044, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -32.1
+      value: -448
       objectReference: {fileID: 0}
     - target: {fileID: 1811414812285520241, guid: 4206db06de470da47ba431c2697e2044, type: 3}
       propertyPath: m_AnchorMax.x
@@ -7451,6 +7451,9 @@ MonoBehaviour:
   possessSfx: {fileID: 8300000, guid: f4d2fca36262cfd4e9e956522939698c, type: 3}
   moveSfx: {fileID: 0}
   sfxVolume: 1
+  owner: 0
+  player1Material: {fileID: 0}
+  player2Material: {fileID: 0}
 --- !u!4 &1715824490 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bfbf1cdffbaeaab48b7c2bee978010e0, type: 3}
@@ -7815,8 +7818,11 @@ MonoBehaviour:
   mainCamera: {fileID: 686660639}
   rotationSpeed: 0.2
   zoomSpeed: 0.05
+  pcScrollZoomSpeed: 0.02
   minFOV: 25
   maxFOV: 70
+  minOrthoSize: 2
+  maxOrthoSize: 12
   pinchDeadzone: 2.5
 --- !u!4 &1857622237
 Transform:
