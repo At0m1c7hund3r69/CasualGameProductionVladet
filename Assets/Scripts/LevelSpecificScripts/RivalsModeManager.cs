@@ -1,5 +1,6 @@
-using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.Events;
 
 public class RivalsModeManager : MonoBehaviour
@@ -21,6 +22,8 @@ public class RivalsModeManager : MonoBehaviour
     [Header("Event States")]
     public UnityEvent<RivalsPlayer> onTurnChanged;
     public UnityEvent<RivalsPlayer> onPlayerWon;
+    public AudioClip winSoundEffect;
+    private AudioSource winAudioSource;
 
     private bool p1HasMadeFirstPossession = false;
     private bool p2HasMadeFirstPossession = false;
@@ -41,6 +44,7 @@ public class RivalsModeManager : MonoBehaviour
         activePlayer = RivalsPlayer.Player1;
         currentPhase = RivalsPhase.FirstBloodP1;
         onTurnChanged?.Invoke(activePlayer);
+        winAudioSource = GetComponent<AudioSource>();
     }
 
     public void RegisterActionCompleted(bool possessedThisTurn)
@@ -159,10 +163,13 @@ public class RivalsModeManager : MonoBehaviour
         }
     }
 
+
+
     public void TriggerPlayerWin(RivalsPlayer winner)
     {
         if (isGameOver) return;
         isGameOver = true;
+        
 
         if (TurnManager.instance != null)
         {
@@ -170,6 +177,7 @@ public class RivalsModeManager : MonoBehaviour
         }
 
         onPlayerWon?.Invoke(winner);
+        winAudioSource.PlayOneShot(winSoundEffect, 1.0f);
     }
 
     public void Forfeit(RivalsPlayer forfeitingPlayer)
