@@ -149,7 +149,7 @@ RectTransform:
   m_GameObject: {fileID: 163497076}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.0573177, y: 3.0573177, z: 3.0573177}
+  m_LocalScale: {x: 2.570929, y: 2.570929, z: 2.570929}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 971469976}
@@ -157,7 +157,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -896, y: -317.1}
+  m_AnchoredPosition: {x: -741.71, y: -266.65}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &163497078
@@ -220,6 +220,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1467804071}
         m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
         m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 163497082}
+        m_TargetAssemblyTypeName: SceneSelect, Assembly-CSharp
+        m_MethodName: Endgame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -433,14 +445,14 @@ RectTransform:
   m_GameObject: {fileID: 617355771}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 30.465202, y: 12.194175, z: 12.194175}
+  m_LocalScale: {x: 25.618494, y: 10.254204, z: 10.254204}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1307500640}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 187, y: 0}
+  m_AnchoredPosition: {x: 169, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &617355773
@@ -1102,12 +1114,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.75
   m_PhysicalUnit: 2
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -1318,14 +1330,14 @@ RectTransform:
   m_GameObject: {fileID: 1483862270}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 6.30304, y: 2.1010134, z: 2.1010134}
+  m_LocalScale: {x: 5.3002896, y: 1.7667632, z: 1.7667632}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1307500640}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -890, y: 291}
+  m_AnchoredPosition: {x: -736.66, y: 244.71}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1483862272
@@ -1393,14 +1405,14 @@ RectTransform:
   m_GameObject: {fileID: 1567374797}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.0564352, y: 1.0877057, z: 1.0564352}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1307500640}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1049.1, y: 75.20001}
+  m_AnchoredPosition: {x: -905.39, y: 68.42}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1567374799
@@ -1530,7 +1542,7 @@ RectTransform:
   m_GameObject: {fileID: 1715487404}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 5.9358425, y: 1.2612302, z: 0.94696}
+  m_LocalScale: {x: 6.270833, y: 1.4212339, z: 1.0004019}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 632934826}
@@ -1538,7 +1550,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -887, y: 54.2}
+  m_AnchoredPosition: {x: -734.14, y: 45.578}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1715487406
@@ -1609,14 +1621,14 @@ RectTransform:
   m_GameObject: {fileID: 1792165088}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3, y: 3.78, z: 3.78}
+  m_LocalScale: {x: 2.52273, y: 3.17864, z: 3.17864}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1307500640}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -896, y: -140.1}
+  m_AnchoredPosition: {x: -741.71, y: -117.81}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1792165090

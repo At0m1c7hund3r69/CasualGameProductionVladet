@@ -1,4 +1,3 @@
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -10,8 +9,11 @@ public class PivotCamera : MonoBehaviour
     [Header("Settings")]
     public float rotationSpeed = 0.2f;
     public float zoomSpeed = 0.05f;
+    public float pcScrollZoomSpeed = 0.02f;
     public float minFOV = 25f;
     public float maxFOV = 70f;
+    public float minOrthoSize = 2f;
+    public float maxOrthoSize = 12f;
 
     public float pinchDeadzone = 2.5f;
 
@@ -21,8 +23,12 @@ public class PivotCamera : MonoBehaviour
 
     private void Update()
     {
+        if (mainCamera == null) return;
+
+        HandleMouseInput();
+
         var touch = Touchscreen.current;
-        if (touch == null || mainCamera == null) return;
+        if (touch == null) return;
 
         bool touch0Active = touch.touches[0].press.isPressed;
         bool touch1Active = touch.touches[1].press.isPressed;
@@ -34,6 +40,24 @@ public class PivotCamera : MonoBehaviour
         else
         {
             wasTwoFingersTouching = false;
+        }
+    }
+
+    private void HandleMouseInput()
+    {
+        var mouse = Mouse.current;
+        if (mouse == null) return;
+
+        float scrollY = mouse.scroll.ReadValue().y;
+        if (Mathf.Abs(scrollY) > 0.01f)
+        {
+            ApplyZoom(scrollY * pcScrollZoomSpeed);
+        }
+
+        if (mouse.rightButton.isPressed)
+        {
+            float mouseDeltaX = mouse.delta.ReadValue().x;
+            transform.Rotate(Vector3.up, mouseDeltaX * rotationSpeed, Space.World);
         }
     }
 
@@ -68,16 +92,21 @@ public class PivotCamera : MonoBehaviour
         }
         else
         {
-            if (mainCamera.orthographic)
-            {
-                mainCamera.orthographicSize -= zoomDelta * (zoomDelta * 0.1f);
-                mainCamera.orthographicSize = Mathf.Clamp(mainCamera.orthographicSize, 2f, 12f);
-            }
-            else
-            {
-                mainCamera.fieldOfView -= zoomDelta * zoomSpeed;
-                mainCamera.fieldOfView = Mathf.Clamp(mainCamera.fieldOfView, minFOV, maxFOV);
-            }
+            ApplyZoom(zoomDelta * zoomSpeed);
+        }
+    }
+
+    private void ApplyZoom(float zoomAmount)
+    {
+        if (mainCamera.orthographic)
+        {
+            mainCamera.orthographicSize -= zoomAmount;
+            mainCamera.orthographicSize = Mathf.Clamp(mainCamera.orthographicSize, minOrthoSize, maxOrthoSize);
+        }
+        else
+        {
+            mainCamera.fieldOfView -= zoomAmount;
+            mainCamera.fieldOfView = Mathf.Clamp(mainCamera.fieldOfView, minFOV, maxFOV);
         }
     }
 }
