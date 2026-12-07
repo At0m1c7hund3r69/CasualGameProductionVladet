@@ -10,7 +10,7 @@ public class GraphicsQuality : MonoBehaviour
 
     public void ChangeGraphicsQuality()
     {
-        QualitySettings.SetQualityLevel(graphicsDropdown.value);
+        QualitySettings.SetQualityLevel(graphicsDropdown.value, false);
     }
     void Start()
     {
